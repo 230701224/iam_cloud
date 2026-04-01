@@ -1,0 +1,11 @@
+code .gitignore
+```
+```
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+migrations/versions/
+*.db
+.DS_Store
